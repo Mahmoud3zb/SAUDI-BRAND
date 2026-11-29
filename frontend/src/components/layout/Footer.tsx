@@ -160,7 +160,15 @@ export function Footer() {
             <span>© {new Date().getFullYear()} سعودي براند. جميع الحقوق محفوظة.</span>
             <span className="text-gray-300 select-none">•</span>
             <span className="text-[11px] text-gray-400 font-mono tracking-wider transition-colors hover:text-gray-600 select-none">
-              powered by <span className="font-semibold text-gray-500">3zb</span>
+              powered by{' '}
+              <a
+                href="https://www.facebook.com/mahmoud.azaab.376"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-gray-500 hover:text-brand-primary hover:underline transition-colors"
+              >
+                3zb
+              </a>
             </span>
           </div>
 
