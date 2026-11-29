@@ -1,6 +1,18 @@
 import { useState } from 'react'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { CheckCircle2, Edit2, FolderTree, Loader2, Plus, Search, XCircle } from 'lucide-react'
+import {
+  AlertTriangle,
+  CheckCircle2,
+  Edit2,
+  FolderTree,
+  Loader2,
+  Plus,
+  Search,
+  Trash2,
+  XCircle,
+} from 'lucide-react'
+import { toast } from 'sonner'
+import { Button } from '../../../components/ui/Button.tsx'
 import { adminApi, type AdminCategory } from '../api/admin.api.ts'
 import { useAdminAuthStore } from '../../auth/admin-auth.store.ts'
 
@@ -12,6 +24,7 @@ export function AdminCategoriesPage() {
   const [search, setSearch] = useState('')
   const [isModalOpen, setIsModalOpen] = useState(false)
   const [editingCategory, setEditingCategory] = useState<AdminCategory | null>(null)
+  const [categoryToDelete, setCategoryToDelete] = useState<AdminCategory | null>(null)
   const [name, setName] = useState('')
   const [description, setDescription] = useState('')
   const [error, setError] = useState<string | null>(null)
@@ -43,6 +56,20 @@ export function AdminCategoriesPage() {
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['admin', 'categories'] })
       queryClient.invalidateQueries({ queryKey: ['categories'] })
+    },
+  })
+
+  const deleteMutation = useMutation({
+    mutationFn: (id: string) => adminApi.deleteCategory(id),
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ['admin', 'categories'] })
+      queryClient.invalidateQueries({ queryKey: ['categories'] })
+      toast.success('تم حذف القسم بنجاح')
+      setCategoryToDelete(null)
+    },
+    onError: (err: Error) => {
+      toast.error(err.message || 'فشل حذف القسم')
+      setCategoryToDelete(null)
     },
   })
 
@@ -172,6 +199,14 @@ export function AdminCategoriesPage() {
                         >
                           {cat.isActive !== false ? 'تعطيل' : 'تفعيل'}
                         </button>
+                        <button
+                          onClick={() => setCategoryToDelete(cat)}
+                          className="p-1.5 text-red-500 hover:text-red-700 hover:bg-red-50 rounded-lg transition-colors cursor-pointer"
+                          title="حذف القسم"
+                          aria-label="حذف القسم"
+                        >
+                          <Trash2 className="h-3.5 w-3.5" />
+                        </button>
                       </div>
                     </td>
                   </tr>
@@ -240,6 +275,50 @@ export function AdminCategoriesPage() {
                 </button>
               </div>
             </form>
+          </div>
+        </div>
+      )}
+
+      {/* Delete Confirmation Modal */}
+      {categoryToDelete && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-2xs">
+          <div className="bg-white rounded-3xl w-full max-w-md p-6 shadow-2xl border border-gray-100 animate-in fade-in zoom-in-95 duration-150">
+            <div className="flex items-center gap-3.5 mb-4">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-red-50 text-red-600">
+                <AlertTriangle className="h-6 w-6" />
+              </div>
+              <div>
+                <h3 className="text-base font-bold text-gray-900">تأكيد حذف القسم</h3>
+                <p className="text-xs text-gray-500 mt-0.5">عملية الحذف نهائية ولا يمكن التراجع عنها</p>
+              </div>
+            </div>
+
+            <p className="text-xs text-gray-600 leading-relaxed mb-6 bg-gray-50 p-3.5 rounded-2xl border border-gray-100">
+              هل أنت متأكد من رغبتك في حذف القسم{' '}
+              <span className="font-bold text-gray-900">«{categoryToDelete.name}»</span>؟ سيتم مسحه
+              نهائياً من قاعدة البيانات والمتجر.
+            </p>
+
+            <div className="flex items-center justify-end gap-2.5">
+              <Button
+                variant="secondary"
+                size="md"
+                onClick={() => setCategoryToDelete(null)}
+                disabled={deleteMutation.isPending}
+                className="text-xs font-semibold px-4 cursor-pointer"
+              >
+                إلغاء
+              </Button>
+              <Button
+                variant="primary"
+                size="md"
+                onClick={() => deleteMutation.mutate(categoryToDelete._id)}
+                isLoading={deleteMutation.isPending}
+                className="text-xs font-bold px-5 bg-red-600 hover:bg-red-700 text-white border-transparent cursor-pointer"
+              >
+                نعم، احذف القسم
+              </Button>
+            </div>
           </div>
         </div>
       )}

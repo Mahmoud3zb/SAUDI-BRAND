@@ -9,6 +9,7 @@ import { getCategory } from "./category-controllers/get-category";
 import { addCategory, addCategoryValidation } from "./category-controllers/add-category";
 import { updateCategory } from "./category-controllers/update-category";
 import { deactiviteCategory } from "./category-controllers/deactivite-category";
+import { deleteCategory } from "./category-controllers/delete-category";
 
 const router = Router();
 
@@ -41,6 +42,14 @@ router.patch(
     isAuthorized(Role.ADMIN),
     requirePermission("manage_categories", "manage_products"),
     deactiviteCategory
+);
+
+router.delete(
+    "/:id",
+    isAuthenticated,
+    isAuthorized(Role.ADMIN),
+    requirePermission("manage_categories", "manage_products"),
+    deleteCategory
 );
 
 export default router;

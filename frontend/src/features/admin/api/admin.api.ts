@@ -153,6 +153,8 @@ export const adminApi = {
     apiClient<{ message: string; data: AdminCategory }>(`/category/${id}`, { method: 'PUT', data }),
   toggleCategoryStatus: (id: string) =>
     apiClient<{ message: string }>(`/category/${id}/deactivate`, { method: 'PATCH' }),
+  deleteCategory: (id: string) =>
+    apiClient<{ message: string }>(`/category/${id}`, { method: 'DELETE' }),
 
   // Orders
   getOrders: () =>
