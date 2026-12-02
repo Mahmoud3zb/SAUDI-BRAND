@@ -1,4 +1,4 @@
-import { Eye, MessageCircle, RefreshCw, Truck } from 'lucide-react'
+import { Gift, MessageCircle, ShieldCheck, Truck } from 'lucide-react'
 import { useSettingsStore } from '../../features/settings/settings.store.ts'
 
 export function TrustBadges() {
@@ -6,10 +6,10 @@ export function TrustBadges() {
 
   const trustFeatures = [
     {
-      icon: <Eye className="h-6 w-6 text-brand-primary" aria-hidden="true" />,
-      title: 'حق المعاينة قبل الدفع',
-      description: 'افتحي الشحنة وتأكدي من كل منتج أمام المندوب قبل سداد أي مليم.',
-      tag: 'راحة وأمان 100%',
+      icon: <ShieldCheck className="h-6 w-6 text-brand-primary" aria-hidden="true" />,
+      title: 'منتجات أصلية 100%',
+      description: 'عطور ومستحضرات عناية مختارة بعناية بأعلى معايير الجودة والأصالة.',
+      tag: 'جودة مضمونة',
     },
     {
       icon: <Truck className="h-6 w-6 text-brand-primary" aria-hidden="true" />,
@@ -18,10 +18,10 @@ export function TrustBadges() {
       tag: 'تسليم حتى باب البيت',
     },
     {
-      icon: <RefreshCw className="h-6 w-6 text-brand-primary" aria-hidden="true" />,
-      title: 'استبدال واسترجاع 14 يوم',
-      description: 'ضمان كامل لحقوقكِ في الاستبدال أو الاسترجاع بكل سهولة ويسر.',
-      tag: 'ضمان حماية المستهلك',
+      icon: <Gift className="h-6 w-6 text-brand-primary" aria-hidden="true" />,
+      title: 'تغليف فاخر وآمن',
+      description: 'تغليف محكم وأنيق يحافظ على العطور والمستحضرات والهدايا في أبهى صورة.',
+      tag: 'عناية بالتفاصيل',
     },
     {
       icon: <MessageCircle className="h-6 w-6 text-emerald-600" aria-hidden="true" />,

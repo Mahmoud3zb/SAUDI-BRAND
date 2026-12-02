@@ -55,7 +55,7 @@ export function AboutUsPage() {
           <div className="p-4 rounded-2xl bg-brand-soft-pink/20 border border-brand-soft-pink/60 space-y-2">
             <ShieldCheck className="h-6 w-6 text-brand-primary" />
             <h3 className="font-bold text-gray-900 text-xs">شفافية وأمان تام</h3>
-            <p className="text-[11px] text-gray-500">حق المعاينة قبل الاستلام والدفع، وسياسة استبدال مرنة 14 يوماً.</p>
+            <p className="text-[11px] text-gray-500">تغليف آمن ومحكم، ومتابعة مستمرة لطلبكِ حتى الوصول لباب البيت.</p>
           </div>
         </div>
 

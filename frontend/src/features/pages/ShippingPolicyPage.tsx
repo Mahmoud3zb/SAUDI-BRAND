@@ -1,4 +1,4 @@
-import { CheckCircle2, Eye, MessageCircle, Truck } from 'lucide-react'
+import { CheckCircle2, MessageCircle, Truck } from 'lucide-react'
 import { Link } from 'react-router'
 import { useSettingsStore } from '../settings/settings.store.ts'
 
@@ -26,19 +26,6 @@ export function ShippingPolicyPage() {
           <p className="text-sm text-gray-500 mt-2 leading-relaxed">
             نحرص في سعودي براند على تقديم أسرع وأرقى تجربة توصيل حتى باب منزلك في كافة أنحاء جمهورية مصر العربية.
           </p>
-        </div>
-
-        {/* Highlight Banner: Inspection before Payment */}
-        <div className="p-5 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-start gap-4">
-          <div className="p-2.5 bg-emerald-500 text-white rounded-xl shrink-0">
-            <Eye className="h-6 w-6" />
-          </div>
-          <div>
-            <h3 className="font-bold text-emerald-950 text-base">حق المعاينة قبل الاستلام والدفع 🔍</h3>
-            <p className="text-xs sm:text-sm text-emerald-900 mt-1 leading-relaxed">
-              يحق لكِ بالكامل فتح الشحنة ومعاينة كافة المنتجات المطلوبة والتأكد من سلامتها ومطابقتها أمام مندوب شركة الشحن قبل دفع أي مبلغ.
-            </p>
-          </div>
         </div>
 
         {/* Shipping Rates Table */}

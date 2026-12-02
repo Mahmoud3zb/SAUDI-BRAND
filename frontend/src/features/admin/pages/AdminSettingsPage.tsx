@@ -513,7 +513,7 @@ export function AdminSettingsPage() {
                   required
                   value={inputAnnouncementText}
                   onChange={(e) => setCustomAnnouncementText(e.target.value)}
-                  placeholder="مثال: توصيل لجميع محافظات مصر • معاينة قبل الاستلام • عطور وعناية أصلية 100%"
+                  placeholder="مثال: توصيل لجميع محافظات مصر • عطور ومستحضرات عناية أصلية 100%"
                   className="w-full rounded-2xl border border-gray-200 p-3 text-xs text-gray-800 focus:border-brand-primary focus:outline-none"
                 />
               </div>

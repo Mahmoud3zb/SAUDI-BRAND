@@ -22,11 +22,11 @@ export function Footer() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-semibold text-gray-700">
             <div className="flex items-center gap-2">
               <Truck className="h-4 w-4 text-brand-primary shrink-0" />
-              <span>شحن سريع لجميع محافظات مصر (معاينة قبل الدفع)</span>
+              <span>شحن سريع لجميع محافظات مصر</span>
             </div>
             <div className="flex items-center gap-2">
               <ShieldCheck className="h-4 w-4 text-brand-primary shrink-0" />
-              <span>استبدال واسترجاع مضمون خلال 14 يوماً</span>
+              <span>عطور ومستحضرات عناية أصلية 100%</span>
             </div>
             <div className="flex items-center gap-2">
               <MessageCircle className="h-4 w-4 text-emerald-600 shrink-0" />
@@ -106,11 +106,6 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/return-policy" className="transition-colors hover:text-brand-primary font-medium">
-                  سياسة الاسترجاع والاستبدال (14 يوم)
-                </Link>
-              </li>
-              <li>
                 <Link to="/about-us" className="transition-colors hover:text-brand-primary font-medium">
                   عن سعودي براند
                 </Link>
@@ -176,10 +171,6 @@ export function Footer() {
           <div className="flex items-center justify-center gap-4 sm:gap-6 text-xs text-gray-500 font-medium">
             <Link to="/shipping-policy" className="hover:text-brand-primary transition-colors py-1">
               الشحن والتوصيل
-            </Link>
-            <span className="text-gray-300 select-none">•</span>
-            <Link to="/return-policy" className="hover:text-brand-primary transition-colors py-1">
-              سياسة الاسترجاع
             </Link>
             <span className="text-gray-300 select-none">•</span>
             <Link to="/about-us" className="hover:text-brand-primary transition-colors py-1">

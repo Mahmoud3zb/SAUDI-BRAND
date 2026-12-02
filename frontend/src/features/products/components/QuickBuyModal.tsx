@@ -192,7 +192,7 @@ export function QuickBuyModal({
                 شراء سريع بنقرة واحدة
               </h2>
               <p className="text-[11px] text-gray-500">
-                اطلب الآن وادفع عند الاستلام بضمان المعاينة
+                اطلب الآن بخطوات بسيطة وتأكيد فوري عبر الواتساب
               </p>
             </div>
           </div>
@@ -400,7 +400,7 @@ export function QuickBuyModal({
           <div className="flex items-center justify-around py-1 text-[10px] text-gray-500 border-t border-gray-100">
             <span className="flex items-center gap-1">
               <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
-              <span>معاينة قبل الاستلام</span>
+              <span>منتجات أصلية 100%</span>
             </span>
             <span className="flex items-center gap-1">
               <Truck className="h-3.5 w-3.5 text-brand-primary" />

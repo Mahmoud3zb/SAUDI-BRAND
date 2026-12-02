@@ -6,7 +6,6 @@ import { ProductDetailPage } from '../features/products/pages/ProductDetailPage.
 import { CheckoutPage } from '../features/checkout/pages/CheckoutPage.tsx'
 import { OrderSuccessPage } from '../features/checkout/pages/OrderSuccessPage.tsx'
 import { ShippingPolicyPage } from '../features/pages/ShippingPolicyPage.tsx'
-import { ReturnPolicyPage } from '../features/pages/ReturnPolicyPage.tsx'
 import { AboutUsPage } from '../features/pages/AboutUsPage.tsx'
 import { AdminRoute } from '../features/admin/components/AdminRoute.tsx'
 import { AdminLayout } from '../features/admin/components/AdminLayout.tsx'
@@ -43,10 +42,6 @@ export const router = createBrowserRouter([
       {
         path: 'shipping-policy',
         element: <ShippingPolicyPage />,
-      },
-      {
-        path: 'return-policy',
-        element: <ReturnPolicyPage />,
       },
       {
         path: 'about-us',

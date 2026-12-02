@@ -567,7 +567,7 @@ export function CheckoutPage() {
               <div className="h-6 w-px bg-brand-soft-pink" />
               <div className="flex flex-col items-center gap-1">
                 <CheckCircle2 className="h-4 w-4 text-brand-primary" />
-                <span>معاينة قبل الاستلام</span>
+                <span>منتجات أصلية 100%</span>
               </div>
               <div className="h-6 w-px bg-brand-soft-pink" />
               <div className="flex flex-col items-center gap-1">

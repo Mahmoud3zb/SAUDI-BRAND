@@ -711,7 +711,7 @@ export function AdminOrdersPage() {
               </div>
 
               <div className="text-center text-[10px] text-gray-400 pt-1">
-                شكراً لثقتكم في متجر سعودي براند • يحق للعميل المعاينة قبل الدفع
+                شكراً لثقتكم في متجر سعودي براند • نتمنى لكم تجربة تسوق سعيدة
               </div>
             </div>
 

@@ -32,7 +32,7 @@ export const useSettingsStore = create<SettingsState>()(
       whatsappNumberIntl: '201006488707',
       contactChannels: DEFAULT_CHANNELS,
       storeName: 'سعودي براند',
-      announcementText: 'توصيل لجميع محافظات مصر • معاينة قبل الاستلام • عطور وعناية أصلية 100%',
+      announcementText: 'توصيل لجميع محافظات مصر • عطور ومستحضرات عناية أصلية 100%',
       isAnnouncementEnabled: true,
       announcementLink: '/products',
       shippingRates: {

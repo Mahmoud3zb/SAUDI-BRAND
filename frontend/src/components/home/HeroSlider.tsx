@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Eye, ShieldCheck, ShoppingCart, Truck } from 'lucide-react'
+import { ShieldCheck, ShoppingCart, Sparkles, Truck } from 'lucide-react'
 import { Link } from 'react-router'
 import { useBanners } from '../../features/products/hooks/useBanners.ts'
 import { Button } from '../ui/Button.tsx'
@@ -68,7 +68,7 @@ export function HeroSlider() {
               فخامة العطور وأسرار العناية الملكية
             </h1>
             <p className="mt-2 text-xs sm:text-base text-[#4a3b32] font-semibold leading-relaxed max-w-xs sm:max-w-md">
-              تشكيلة مختارة بعناية لأرقى الماركات • حق المعاينة الكاملة لشحنتك قبل الدفع
+              تشكيلة مختارة بعناية لأرقى الماركات • عطور ومستحضرات عناية أصلية 100%
             </p>
 
             {/* Primary Action Button */}
@@ -88,16 +88,16 @@ export function HeroSlider() {
             {/* Trust Highlights Bar (Desktop) */}
             <div className="hidden md:flex mt-8 flex-wrap items-center justify-start gap-3 text-xs font-semibold text-[#4a3b32] pt-4 border-t border-brand-primary/10">
               <div className="flex items-center gap-1.5 bg-white/70 px-3 py-1.5 rounded-full border border-brand-soft-pink shadow-2xs">
-                <Eye className="h-3.5 w-3.5 text-brand-primary shrink-0" aria-hidden="true" />
-                <span>معاينة قبل الاستلام</span>
+                <ShieldCheck className="h-3.5 w-3.5 text-brand-primary shrink-0" aria-hidden="true" />
+                <span>منتجات أصلية 100%</span>
               </div>
               <div className="flex items-center gap-1.5 bg-white/70 px-3 py-1.5 rounded-full border border-brand-soft-pink shadow-2xs">
                 <Truck className="h-3.5 w-3.5 text-brand-primary shrink-0" aria-hidden="true" />
                 <span>شحن سريع لمحافظات مصر</span>
               </div>
               <div className="flex items-center gap-1.5 bg-white/70 px-3 py-1.5 rounded-full border border-brand-soft-pink shadow-2xs">
-                <ShieldCheck className="h-3.5 w-3.5 text-brand-primary shrink-0" aria-hidden="true" />
-                <span>استرجاع واستبدال 14 يوم</span>
+                <Sparkles className="h-3.5 w-3.5 text-brand-primary shrink-0" aria-hidden="true" />
+                <span>تغليف فاخر وآمن</span>
               </div>
             </div>
           </div>

@@ -87,7 +87,7 @@ const SettingSchema = new Schema<ISetting>(
         },
         announcementText: {
             type: String,
-            default: "توصيل لجميع محافظات مصر • معاينة قبل الاستلام • عطور وعناية أصلية 100%",
+            default: "توصيل لجميع محافظات مصر • عطور ومستحضرات عناية أصلية 100%",
             trim: true,
         },
         isAnnouncementEnabled: {
@@ -136,7 +136,7 @@ export async function getOrCreateSettings(): Promise<ISetting> {
                 advisor: { number: "01006488707", intl: "201006488707" },
             },
             storeName: "سعودي براند",
-            announcementText: "توصيل لجميع محافظات مصر • معاينة قبل الاستلام • عطور وعناية أصلية 100%",
+            announcementText: "توصيل لجميع محافظات مصر • عطور ومستحضرات عناية أصلية 100%",
             isAnnouncementEnabled: true,
             announcementLink: "/products",
             shippingRates: {
