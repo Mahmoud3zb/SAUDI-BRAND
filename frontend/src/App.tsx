@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import { BestSellersSection } from './components/home/BestSellersSection.tsx'
 import { CuratedProductsSection } from './components/home/CuratedProductsSection.tsx'
 import { HeroSlider } from './components/home/HeroSlider.tsx'
@@ -24,6 +25,7 @@ function App() {
         {/* 5. Modern Glassmorphism Trust Badges */}
         <TrustBadges />
       </div>
+      <Analytics />
     </div>
   )
 }
